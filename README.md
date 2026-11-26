@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+
 <html lang="en">
 <head>
 <meta charset="utf-8">
@@ -47,15 +47,13 @@ footer{text-align:center;color:var(--mute);font-family:system-ui,sans-serif;font
 </head>
 <body>
 <div class="w">
-<nav><span class="logo">YOUR NAME</span><div><a href="#work">Work</a><a href="#services">Services</a><a href="#contact">Contact</a></div></nav>
-
+<nav><span class="logo">Rohit Tawar</span><div><a href="#work">Work</a><a href="#services">Services</a><a href="#contact">Contact</a></div></nav>
 <header class="hero">
   <div class="eyebrow">Professional Portfolio</div>
   <h1>Websites that help brands sell online.</h1>
   <p class="lead">A selection of live eCommerce stores across food, bakery, fashion, jewellery and lifestyle, built for businesses in Australia, Canada, the UK and the US.</p>
   <div class="stats"><div><b>15</b><span>Live websites</span></div><div><b>5</b><span>Industries</span></div><div><b>4</b><span>Countries</span></div></div>
 </header>
-
 <section id="work">
   <h2>Selected Work</h2>
   <div class="filters" id="f"></div>
